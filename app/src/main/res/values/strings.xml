@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">20261833-Lab-Assesment-2</string>
+    <string-array name="options_array">
+        <item>Select a food item...</item>
+        <item>Chicken Palau</item>
+        <item>Lamb Palau</item>
+        <item>Pizza</item>
+        <item>Chow Mein</item>
+    </string-array>
+</resources>
